@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-15",
+  "updated": "2026-12-18",
   "masjids": [
     {
       "id": "masjid-al-haram",
@@ -108,8 +108,9 @@
       "website": "https://danforthcommunitycenter.org/home",
       "prayerTimeSourceUrl": "https://danforthcommunitycenter.org/home",
       "verified": true,
-      "notes": "Address and website supplied directly by the app owner (2026-09). Coordinates are a neighbourhood-level approximation pending a precise pin - see docs/MASJID_DIRECTORY.md.",
-      "timezone": "America/Toronto"
+      "notes": "Address and website supplied directly by the app owner (2026-09). Coordinates are a neighbourhood-level approximation pending a precise pin - see docs/MASJID_DIRECTORY.md. Prayer times: the AthanPlus widget embedded on the masjid's home page (checked 2026-12-18).",
+      "timezone": "America/Toronto",
+      "prayerTimesUrl": "https://timing.athanplus.com/masjid/widgets/embed?theme=1&masjid_id=rdRyqDAG"
     },
     {
       "id": "sunnatul-jamaat-ontario",
@@ -123,8 +124,9 @@
       "website": "https://www.sunatuljamaat.com/",
       "prayerTimeSourceUrl": "https://www.sunatuljamaat.com/",
       "verified": true,
-      "notes": "Address and website supplied directly by the app owner (2026-09). Coordinates are a neighbourhood-level approximation pending a precise pin - see docs/MASJID_DIRECTORY.md.",
-      "timezone": "America/Toronto"
+      "notes": "Address and website supplied directly by the app owner (2026-09). Coordinates are a neighbourhood-level approximation pending a precise pin - see docs/MASJID_DIRECTORY.md. Prayer times: the board embedded on the masjid's home page, titled with its name (checked 2026-12-18).",
+      "timezone": "America/Toronto",
+      "prayerTimesUrl": "https://crm.mapplehost.com/prayer-times"
     },
     {
       "id": "baitul-mukarram-islamic-society",
@@ -169,10 +171,12 @@
       "longitude": -79.273,
       "coordinatesApproximate": true,
       "website": "http://www.smacanada.ca/",
-      "prayerTimeSourceUrl": "http://www.smacanada.ca/",
+      "prayerTimeSourceUrl": "https://www-smacanada-ca.filesusr.com/html/9ac77a_67773c4c3ae9ca3b5096217b554c2572.html",
       "verified": true,
-      "notes": "Address and website supplied directly by the app owner (2026-09). Coordinates are a neighbourhood-level approximation pending a precise pin - see docs/MASJID_DIRECTORY.md.",
-      "timezone": "America/Toronto"
+      "notes": "Address and website supplied directly by the app owner (2026-09). Coordinates are a neighbourhood-level approximation pending a precise pin - see docs/MASJID_DIRECTORY.md. Prayer times: the Galaxystream table the home page embeds through this Wix-hosted frame; if SMA re-edits that block the link changes and needs re-checking (checked 2026-12-18).",
+      "timezone": "America/Toronto",
+      "prayerTimesSelector": "table.prayerTimes",
+      "prayerTimesMustContain": "Fajr"
     },
     {
       "id": "masjid-huzaifah",
@@ -202,8 +206,10 @@
       "website": "https://subhanislamicassociation.org/",
       "prayerTimeSourceUrl": "https://subhanislamicassociation.org/",
       "verified": true,
-      "notes": "Address and website supplied directly by the app owner (2026-09). Coordinates are a neighbourhood-level approximation pending a precise pin - see docs/MASJID_DIRECTORY.md.",
-      "timezone": "America/Toronto"
+      "notes": "Address and website supplied directly by the app owner (2026-09). Coordinates are a neighbourhood-level approximation pending a precise pin - see docs/MASJID_DIRECTORY.md. Prayer times: the #prayer-times section of the home page (checked 2026-12-18).",
+      "timezone": "America/Toronto",
+      "prayerTimesSelector": "#prayer-times",
+      "prayerTimesMustContain": "Fajr"
     },
     {
       "id": "masjid-al-jannah",
@@ -249,8 +255,9 @@
       "website": "https://centralmosque.ca/",
       "prayerTimeSourceUrl": "https://centralmosque.ca/",
       "verified": true,
-      "notes": "Address and website supplied directly by the app owner (2026-09). Coordinates are a neighbourhood-level approximation pending a precise pin - see docs/MASJID_DIRECTORY.md.",
-      "timezone": "America/Toronto"
+      "notes": "Address and website supplied directly by the app owner (2026-09). Coordinates are a neighbourhood-level approximation pending a precise pin - see docs/MASJID_DIRECTORY.md. Prayer times: the AthanPlus widget embedded on the masjid's home page (checked 2026-12-18).",
+      "timezone": "America/Toronto",
+      "prayerTimesUrl": "https://timing.athanplus.com/masjid/widgets/embed?theme=1&masjid_id=0AWOqRAj"
     },
     {
       "id": "abu-huraira-center",
