@@ -833,6 +833,51 @@
       "verified": true,
       "notes": "Official website checked 2026-12-21 (found via its OpenStreetMap entry or a web search, then opened and confirmed to be this masjid's own site). Position from its OpenStreetMap pin. Prayer times: the timetable its own website embeds, checked at phone width 2026-12-21.",
       "prayerTimesUrl": "https://mawaqit.net/fr/w/mosquee-rahman-ctr-culturel-sherbrooke-qc?showOnly5PrayerTimes=0"
+    },
+    {
+      "id": "cci-laval-khalid-ben-el-walid",
+      "name": "Centre Culturel Islamique de Laval (Khalid Ben El Walid)",
+      "city": "Laval",
+      "country": "Canada",
+      "address": "1330 Rue Antonio, Laval, QC H7V 3N4",
+      "latitude": 45.54756,
+      "longitude": -73.75428,
+      "coordinatesApproximate": false,
+      "website": "https://ccil-kbw.com/",
+      "timezone": "America/Toronto",
+      "verified": true,
+      "notes": "Official website checked 2026-12-21; it is the site the masjid's own Mawaqit page lists, and its address is from that website. Position from its OpenStreetMap pin. Prayer times: the masjid's own Mawaqit timetable, confirmed by the app owner (Mawaqit asks AI agents not to visit its site, so it was not opened by Claude).",
+      "prayerTimesUrl": "https://mawaqit.net/en/w/kbw?showOnly5PrayerTimes=0"
+    },
+    {
+      "id": "centre-sakina-montreal",
+      "name": "Centre Sakina Montréal",
+      "city": "Dollard-des-Ormeaux",
+      "country": "Canada",
+      "address": "2111-A Boul. St-Régis, Dollard-des-Ormeaux, QC H9B 3L7",
+      "latitude": 45.48555,
+      "longitude": -73.78786,
+      "coordinatesApproximate": false,
+      "website": "https://sakinamontreal.com/",
+      "timezone": "America/Toronto",
+      "verified": true,
+      "notes": "Official website checked 2026-12-21; it is the site the masjid's own Mawaqit page lists, and its address is from that website. Position from the OpenStreetMap address point for 2111 Boul. Saint-Régis. Prayer times: the masjid's own Mawaqit timetable, confirmed by the app owner (Mawaqit asks AI agents not to visit its site, so it was not opened by Claude).",
+      "prayerTimesUrl": "https://mawaqit.net/en/w/sakina-mtl?showOnly5PrayerTimes=0"
+    },
+    {
+      "id": "mosquee-as-salam-montreal",
+      "name": "Mosquée As-Salam",
+      "city": "Montréal",
+      "country": "Canada",
+      "address": "1232 Rue Stanley, Montréal, QC",
+      "latitude": 45.49866,
+      "longitude": -73.57253,
+      "coordinatesApproximate": false,
+      "website": "https://www.salam-mosque.org/",
+      "timezone": "America/Toronto",
+      "verified": true,
+      "notes": "Official website checked 2026-12-21; it is the site the masjid's own Mawaqit page lists, and its address is from that website. Position from the OpenStreetMap address point for 1232 Rue Stanley. Prayer times: the masjid's own Mawaqit timetable, confirmed by the app owner (Mawaqit asks AI agents not to visit its site, so it was not opened by Claude).",
+      "prayerTimesUrl": "https://mawaqit.net/en/w/alsalam-mtl?showOnly5PrayerTimes=0"
     }
   ]
 }
