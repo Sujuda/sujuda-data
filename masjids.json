@@ -788,6 +788,51 @@
       "notes": "Official website checked 2026-12-21 (found via its OpenStreetMap entry or a web search, then opened and confirmed to be this masjid's own site). Position from its OpenStreetMap pin. Prayer times: the timetable section of its own website, checked at phone width 2026-12-21.",
       "prayerTimesSelector": "#prayer-times-wrapper",
       "prayerTimesMustContain": "Fajr"
+    },
+    {
+      "id": "al-andalous-islamic-center",
+      "name": "Al-Andalous Islamic Center",
+      "city": "Montréal",
+      "country": "Canada",
+      "address": "816 Avenue Sainte-Croix, Saint-Laurent, QC",
+      "latitude": 45.51366,
+      "longitude": -73.67621,
+      "coordinatesApproximate": false,
+      "website": "https://www.icandalous.ca/",
+      "timezone": "America/Toronto",
+      "verified": true,
+      "notes": "Official website checked 2026-12-21 (found via its OpenStreetMap entry or a web search, then opened and confirmed to be this masjid's own site). Position from its OpenStreetMap pin. Prayer times: the timetable its own website embeds, checked at phone width 2026-12-21.",
+      "prayerTimesUrl": "https://mawaqit.net/fr/w/al-andalous-mtl?showOnly5PrayerTimes=0"
+    },
+    {
+      "id": "islamic-centre-of-quebec",
+      "name": "Islamic Centre of Quebec (ICQ)",
+      "city": "Montréal",
+      "country": "Canada",
+      "address": "2520 Chemin Laval, Saint-Laurent, QC H4L 3A1",
+      "latitude": 45.52127,
+      "longitude": -73.70472,
+      "coordinatesApproximate": false,
+      "website": "https://icqmontreal.com/",
+      "timezone": "America/Toronto",
+      "verified": true,
+      "notes": "Official website checked 2026-12-21 (found via its OpenStreetMap entry or a web search, then opened and confirmed to be this masjid's own site). Position from its OpenStreetMap pin. Prayer times: the timetable its own website embeds, checked at phone width 2026-12-21.",
+      "prayerTimesUrl": "https://moonode.tv/mobile/glassy/DINSCREEN-855424-SAINTLAURANT-CANADA-H4L3A1"
+    },
+    {
+      "id": "acie-mosquee-arrahmane-sherbrooke",
+      "name": "Mosquée A'Rahmane (Association Culturelle Islamique de l'Estrie)",
+      "city": "Sherbrooke",
+      "country": "Canada",
+      "address": "1200 Rue Massé, Sherbrooke, QC",
+      "latitude": 45.3861,
+      "longitude": -71.90596,
+      "coordinatesApproximate": false,
+      "website": "https://www.acie.ca/",
+      "timezone": "America/Toronto",
+      "verified": true,
+      "notes": "Official website checked 2026-12-21 (found via its OpenStreetMap entry or a web search, then opened and confirmed to be this masjid's own site). Position from its OpenStreetMap pin. Prayer times: the timetable its own website embeds, checked at phone width 2026-12-21.",
+      "prayerTimesUrl": "https://mawaqit.net/fr/w/mosquee-rahman-ctr-culturel-sherbrooke-qc?showOnly5PrayerTimes=0"
     }
   ]
 }
