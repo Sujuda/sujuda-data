@@ -1451,6 +1451,20 @@
       "timezone": "America/Toronto",
       "verified": true,
       "notes": "Official website checked 2026-12-21/22 (MAC's own centre page). Position from its OpenStreetMap pin. No Prayer times button: its prayer-times page has no timetable in the page, and the site often loads very slowly. Added so the app's name rule does not merge it into Toronto Islamic Centre."
+    },
+    {
+      "id": "isna-islamic-centre-of-canada",
+      "name": "ISNA Islamic Centre of Canada",
+      "city": "Mississauga",
+      "country": "Canada",
+      "address": "2200 South Sheridan Way, Mississauga, ON",
+      "latitude": 43.5202,
+      "longitude": -79.6505,
+      "coordinatesApproximate": false,
+      "website": "https://www.isnacanada.com/our-spaces/islamic-centre-of-canada/",
+      "timezone": "America/Toronto",
+      "verified": true,
+      "notes": "Website confirmed by the app owner on their phone (2026-12-22): isnacanada.com blocks automated visitors, so Claude could not open it. Position from its OpenStreetMap pin (\"Isna Canada\"). No Prayer times button yet: its times appear only in a pop-up on the site; revisit when the owner shares what the pop-up uses."
     }
   ]
 }
