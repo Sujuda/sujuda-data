@@ -13,3 +13,4 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 scripts/check_masjids.py masjids.json
       - run: python3 scripts/check_app_config.py app.json
+      - run: python3 scripts/check_hidden.py hidden.json

@@ -85,3 +85,9 @@ Google Play, so a wrong number can't harm anyone. Use `0` to turn it off.
 
 If anything in `app.json` breaks a rule, the check fails (red X) and the
 app ignores the whole file, keeping its last good copy.
+
+## `hidden.json`
+
+Map entries the app leaves out of its list. It is generated, so don't edit
+it by hand. To have an entry left out or put back, ask in the app's
+"Report a problem".
