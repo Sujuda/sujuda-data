@@ -89,5 +89,5 @@ app ignores the whole file, keeping its last good copy.
 ## `hidden.json`
 
 Map entries the app leaves out of its list. It is generated, so don't edit
-it by hand. To have an entry left out or put back, ask in the app's
-"Report a problem".
+it by hand. To have an entry left out or put back, contact the
+app's owner.
