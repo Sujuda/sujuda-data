@@ -1828,6 +1828,50 @@
       "notes": "Official website checked 2026-12-24 (listed on its OpenStreetMap entry, then opened and confirmed to be this masjid's own site). Position from its OpenStreetMap pin. Prayer times: the timetable section of its own website, checked at phone width 2026-12-24.",
       "prayerTimesSelector": "table.text-left",
       "prayerTimesMustContain": "Fajr"
+    },
+    {
+      "id": "akram-jomaa-islamic-centre-calgary",
+      "name": "Akram Jomaa Islamic Centre",
+      "city": "Calgary",
+      "country": "Canada",
+      "address": "2624 39 Avenue NE, Calgary, AB",
+      "latitude": 51.08804,
+      "longitude": -114.00038,
+      "coordinatesApproximate": false,
+      "website": "https://akramjomaa.com/",
+      "timezone": "America/Edmonton",
+      "verified": true,
+      "notes": "Official website checked 2026-12-24 (opened and confirmed to be this masjid's own site, address shown). Position from its OpenStreetMap pin (matches the street address). Prayer times: the masjid's own claimed page on The Masjid App (themasjidapp.org, kept up to date by the masjid; treated like Mawaqit under the owner's Dec 2026 decision), checked at phone width 2026-12-24.",
+      "prayerTimesUrl": "https://themasjidapp.org/ajic/prayers"
+    },
+    {
+      "id": "baitul-mukarram-islamic-centre-calgary",
+      "name": "Baitul Mukarram Islamic Centre Calgary (BMICC)",
+      "city": "Calgary",
+      "country": "Canada",
+      "address": "Unit 207, 3770 Westwinds Drive NE, Calgary, AB T3J 5H3",
+      "latitude": 51.1073,
+      "longitude": -113.97387,
+      "coordinatesApproximate": false,
+      "website": "https://bmicc.info/",
+      "timezone": "America/Edmonton",
+      "verified": true,
+      "notes": "Official website checked 2026-12-24 (opened and confirmed to be this masjid's own site, address shown). Position from a geocode of its street address (the building), as it has no OpenStreetMap pin. Prayer times: the Masjid App timetable embedded on its own website's prayer-times page, checked 2026-12-24.",
+      "prayerTimesUrl": "https://themasjidapp.org/129382/prayers"
+    },
+    {
+      "id": "islamic-information-society-of-calgary-downtown",
+      "name": "Islamic Information Society of Calgary (Downtown Calgary Mosque)",
+      "city": "Calgary",
+      "country": "Canada",
+      "address": "1009 7 Avenue SW, Calgary, AB",
+      "latitude": 51.04686,
+      "longitude": -114.08436,
+      "coordinatesApproximate": false,
+      "website": "https://www.iisc.ca/",
+      "timezone": "America/Edmonton",
+      "verified": true,
+      "notes": "Official website checked 2026-12-24 (opened and confirmed to be this masjid's own site, address shown). Position from its OpenStreetMap pin (name 'IISC Downtown Mosque'). No Prayer times link: its prayer-times page has no timetable that can be shown."
     }
   ]
 }
