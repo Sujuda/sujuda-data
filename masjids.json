@@ -1692,6 +1692,23 @@
       "notes": "Official website checked 2026-12-22 (found via its OpenStreetMap entry, then opened and confirmed to be this masjid's own site). Position from its OpenStreetMap pin. Prayer times: the timetable section of its own website, checked at phone width 2026-12-22.",
       "prayerTimesSelector": "div.main-center",
       "prayerTimesMustContain": "Fajr"
+    },
+    {
+      "id": "islamic-society-of-toronto-darus-salaam",
+      "name": "Masjid Darus Salaam (Islamic Society of Toronto)",
+      "city": "Toronto",
+      "country": "Canada",
+      "address": "20 Overlea Blvd, East York, ON M4H 1A4",
+      "latitude": 43.70466,
+      "longitude": -79.35147,
+      "coordinatesApproximate": false,
+      "website": "https://www.islamicsocietyoftoronto.com/",
+      "prayerTimeSourceUrl": "https://www.islamicsocietyoftoronto.com/",
+      "timezone": "America/Toronto",
+      "verified": true,
+      "notes": "Official website checked 2026-12-24 (islamicsocietyoftoronto.com, found via the society's charity listing and confirmed to show this address). New building opened 16 Nov 2025 (the society's old masjid was at 4 Thorncliffe Park Drive). Position from its OpenStreetMap pin (Masjid Dar Us Salaam). Prayer times: the timetable block on its home page, checked at phone width 2026-12-24.",
+      "prayerTimesSelector": "div.elementor-element-fd57e32",
+      "prayerTimesMustContain": "Fajr"
     }
   ]
 }
